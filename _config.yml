@@ -1,0 +1,6 @@
+title: "jlcsuf22"
+description: "Notes, web experiments, and playable mini-games."
+url: "https://jlcsuf22.github.io"
+baseurl: ""
+permalink: /posts/:year/:month/:day/:title/
+markdown: kramdown
